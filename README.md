@@ -41,7 +41,6 @@ agrilakehouse/
 │   ├── data_sources.md
 │   ├── governance.md
 │   ├── data_dictionary.md
-│   └── outreach_email.md
 ├── sql/
 │   ├── 00_setup_catalog.sql      # catalog, schemas, volumes, governance tables
 │   └── 01_governance.sql         # grants, tags, comments
